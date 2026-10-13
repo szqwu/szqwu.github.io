@@ -1,11 +1,11 @@
 ---
-title: "Novel View Synthesis as Video Completion"
+title: "FrameCrafter: Novel View Synthesis as Video Completion"
 collection: publications
-category: manuscripts
+category: conferences
 permalink: /publications/FrameCrafter
 excerpt: '**Qi Wu**, Khiem Vuong, Minsik Jeon, Srinivasa Narasimhan, Deva Ramanan'
 date: 2026-04-11
-venue: 'arXiv'
+venue: 'ECCV'
 paperurl: 'https://arxiv.org/abs/2604.08500'
 codeurl: 'https://github.com/szqwu/FrameCrafter'
 pageurl: 'https://frame-crafter.github.io/'
