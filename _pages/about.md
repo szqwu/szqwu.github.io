@@ -17,7 +17,7 @@ I am actively looking for researcher / Ph.D. opportunities.
 # News
 
 <ul class="news-list">
-  <li><span class="news-date">Dec 2026</span><span><a href="https://gen-map.github.io/">GenMap</a> is on <a href="https://arxiv.org/abs/2612.22925">arXiv</a>, with <a href="https://github.com/szqwu/GenMap">code</a> and <a href="https://huggingface.co/szqwu/GenMap">models</a> released.</span></li>
+  <li><span class="news-date">Dec 2026</span><span>Released <a href="https://gen-map.github.io/">GenMap</a>: <a href="https://arxiv.org/abs/2612.22925">paper</a>, <a href="https://github.com/szqwu/GenMap">code</a> and <a href="https://huggingface.co/szqwu/GenMap">models</a>.</span></li>
   <li><span class="news-date">Jun 2026</span><span><a href="https://frame-crafter.github.io/">FrameCrafter</a> is accepted to <b>ECCV 2026</b>.</span></li>
   <li><span class="news-date">Aug 2025</span><span>Started my MSR at Carnegie Mellon University, advised by Prof. Deva Ramanan.</span></li>
   <li><span class="news-date">Jul 2025</span><span>Received the HKUST Academic Achievement Medal.</span></li>
