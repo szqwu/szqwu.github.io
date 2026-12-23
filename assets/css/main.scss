@@ -552,3 +552,110 @@ body {
     font-size: 0.85em;
   }
 }
+
+/* Preprints, publication pages, small screens, reduced motion
+   ---------------------------------------------------------------------- */
+
+.pub-badge--preprint {
+  color: $primary-color;
+  background: mix(#fff, $primary-color, 90%);
+}
+
+.pub-teaser {
+  display: block;
+  width: 100%;
+  max-width: 620px;
+  margin: 1.5em auto 0;
+  border-radius: 8px;
+}
+
+.archive__item-title,
+.page__title {
+  text-wrap: balance;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid $primary-color;
+  outline-offset: 3px;
+  border-radius: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .page__inner-wrap,
+  .pub-entry__img img,
+  .pub-btn {
+    animation: none;
+    transition: none;
+  }
+}
+
+/* Avatar: always a circle, and a sensible size when the sidebar is on top */
+.sidebar .author__avatar img {
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: 50% 60%;
+}
+
+@include breakpoint(max-width $large - 1px) {
+  .sidebar .author__avatar {
+    width: 88px;
+    margin-bottom: 0;
+  }
+
+  .sidebar .author__avatar img {
+    width: 80px;
+    border-width: 3px !important;
+  }
+
+  .sidebar .author__content,
+  .sidebar .author__urls-wrapper {
+    vertical-align: middle;
+  }
+
+  .sidebar .author__bio {
+    margin-bottom: 0 !important;
+  }
+}
+
+/* Sidebar links: readable size, even spacing */
+.sidebar .author__urls.social-icons {
+  li,
+  li a {
+    font-size: 0.9rem;
+  }
+
+  li {
+    padding: 0.2em 0;
+  }
+
+  a {
+    margin: 0;
+    padding: 0;
+  }
+}
+
+/* Even spacing between papers, no stray rule under titles */
+.pub-entry,
+.pub-entry:first-child {
+  padding: 1.1em 0;
+}
+
+.archive__item.pub-entry {
+  margin: 0;
+}
+
+.page__content .pub-entry__title,
+.archive .pub-entry__title {
+  margin: 0 0 0.4em !important;
+  padding: 0 !important;
+  border-bottom: 0 !important;
+}
+
+.page__content .news-list {
+  padding-left: 0;
+}

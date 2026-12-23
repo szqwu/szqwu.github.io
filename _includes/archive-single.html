@@ -25,7 +25,7 @@
             {% else %}
               "{{ teaser | prepend: '/images/' | prepend: base_path }}"
             {% endif %}
-            alt="{{ title }}">
+            alt="{{ post.title | strip_html | escape }}" loading="lazy">
         </a>
       </div>
     {% endif %}
@@ -39,7 +39,7 @@
       {% if post.collection == 'publications' and post.venue and post.category == 'conferences' %}
         <p class="pub-entry__venue"><span class="pub-badge">{{ post.venue }} {{ post.date | default: "1900-01-01" | date: "%Y" }}</span></p>
       {% elsif post.collection == 'publications' and post.venue %}
-        <p class="pub-entry__venue"><i>{{ post.venue }}</i>, {{ post.date | default: "1900-01-01" | date: "%Y" }}</p>
+        <p class="pub-entry__venue"><span class="pub-badge pub-badge--preprint">{{ post.venue }} {{ post.date | default: "1900-01-01" | date: "%Y" }}</span></p>
       {% elsif post.collection == 'teaching' %}
         <p class="pub-entry__venue">{{ post.type }}, <i>{{ post.venue }}</i>, {{ post.date | default: "1900-01-01" | date: "%Y" }}</p>
       {% endif %}
@@ -52,6 +52,9 @@
         {% endif %}
         {% if post.codeurl %}
           <a href="{{ post.codeurl }}" class="pub-btn"><i class="fab fa-github" aria-hidden="true"></i> Code{% if post.codeurl contains "github.com/" %}<span class="pub-stars" data-repo="{{ post.codeurl | remove: 'https://github.com/' | remove: 'http://github.com/' }}" hidden></span>{% endif %}</a>
+        {% endif %}
+        {% if post.modelurl %}
+          <a href="{{ post.modelurl }}" class="pub-btn"><i class="fa fa-cube" aria-hidden="true"></i> Models</a>
         {% endif %}
         {% if post.slidesurl %}
           <a href="{{ post.slidesurl }}" class="pub-btn"><i class="fa fa-file-powerpoint" aria-hidden="true"></i> Slides</a>

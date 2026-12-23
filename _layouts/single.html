@@ -36,6 +36,10 @@ layout: default
         
         {% if page.collection == 'teaching' %}
           <p> {{ page.type }}, <i>{{ page.venue }}</i>, {{ page.date | default: "1900-01-01" | date: "%Y" }} </p>
+        {% elsif page.collection == 'publications' and page.venue and page.date %}
+          <div class="pub-entry__authors">{{ page.excerpt | markdownify | remove: '<p>' | remove: '</p>' }}</div>
+          <p class="pub-entry__venue"><span class="pub-badge{% if page.category != 'conferences' %} pub-badge--preprint{% endif %}">{{ page.venue }} {{ page.date | date: "%Y" }}</span></p>
+          {% if page.teaser %}<img class="pub-teaser" src="{{ page.teaser | prepend: '/images/' | prepend: base_path }}" alt="">{% endif %}
         {% elsif page.venue and page.date %}
           <p>Published in <i>{{ page.venue }}</i>, {{ page.date | default: "1900-01-01" | date: "%Y" }} </p>
         {% elsif page.date %}
@@ -74,6 +78,9 @@ layout: default
             {% if page.codeurl %}
               <a href="{{ page.codeurl }}" class="pub-btn"><i class="fab fa-github" aria-hidden="true"></i> Code</a>
             {% endif %}
+            {% if page.modelurl %}
+          <a href="{{ page.modelurl }}" class="pub-btn"><i class="fa fa-cube" aria-hidden="true"></i> Models</a>
+        {% endif %}
             {% if page.slidesurl %}
               <a href="{{ page.slidesurl }}" class="pub-btn"><i class="fa fa-file-powerpoint" aria-hidden="true"></i> Slides</a>
             {% endif %}
@@ -88,7 +95,7 @@ layout: default
 
       {% if page.share %}{% include social-share.html %}{% endif %}
 
-      {% include post_pagination.html %}
+      {% unless page.collection == 'publications' %}{% include post_pagination.html %}{% endunless %}
     </div>
 
     {% if site.comments.provider and page.comments %}

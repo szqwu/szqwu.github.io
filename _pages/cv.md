@@ -29,6 +29,7 @@ Research Experience
 * **Graduate Researcher**, Carnegie Mellon University, Aug 2025 -- Present
   * Advised by Prof. Deva Ramanan
   * Topics: video diffusion, world modeling, 3D vision; using video diffusion models for novel view synthesis and 3D reconstruction
+  * Lead author of [GenMap](https://gen-map.github.io/), on arXiv
   * Lead author of [FrameCrafter](https://frame-crafter.github.io/), accepted to ECCV 2026
 
 * **Research Assistant**, The Hong Kong University of Science and Technology, Feb 2024 -- Jun 2025
